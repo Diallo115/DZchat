@@ -1,0 +1,164 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  background: #f0f3f9;
+  color: #172033;
+  padding-bottom: 85px;
+}
+
+.topbar {
+  background: #0755d9;
+  color: white;
+  padding: 18px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.topbar h1 {
+  font-size: 27px;
+}
+
+main {
+  max-width: 650px;
+  margin: auto;
+  padding: 18px;
+}
+
+.welcome,
+.auth,
+.composer,
+.feed {
+  background: white;
+  padding: 20px;
+  border-radius: 15px;
+  margin-bottom: 18px;
+  box-shadow: 0 3px 12px #0000000c;
+}
+
+.welcome h2 {
+  color: #0755d9;
+  margin-bottom: 10px;
+}
+
+.auth h2,
+.composer h3,
+.feed h2 {
+  margin-bottom: 15px;
+}
+
+label {
+  display: block;
+  margin: 12px 0 7px;
+  font-weight: bold;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 13px;
+  border: 1px solid #dce2ed;
+  border-radius: 10px;
+  margin-bottom: 12px;
+  font: inherit;
+  background: white;
+}
+
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 2px solid #0755d9;
+  border-color: #0755d9;
+}
+
+textarea {
+  min-height: 100px;
+  resize: vertical;
+}
+
+button {
+  border: none;
+  padding: 12px 18px;
+  border-radius: 10px;
+  background: #0755d9;
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  margin: 4px 3px 4px 0;
+}
+
+button:hover:not(:disabled) {
+  background: #0646b3;
+}
+
+button:disabled {
+  opacity: 0.6;
+  cursor: not-allowed;
+}
+
+#logoutBtn {
+  background: white;
+  color: #0755d9;
+}
+
+#logoutBtn:hover {
+  background: #e8f0ff;
+}
+
+#authMessage {
+  margin-top: 12px;
+  color: #0755d9;
+  line-height: 1.5;
+}
+
+.post {
+  background: #f0f4fb;
+  padding: 15px;
+  border-radius: 10px;
+  margin-top: 12px;
+  overflow-wrap: anywhere;
+}
+
+.post strong {
+  display: block;
+  color: #0755d9;
+  margin-bottom: 8px;
+}
+
+.post p {
+  line-height: 1.5;
+}
+
+.bottom-nav {
+  position: fixed;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  background: white;
+  display: flex;
+  justify-content: space-around;
+  padding: 17px 5px;
+  padding-bottom: calc(17px + env(safe-area-inset-bottom));
+  box-shadow: 0 -3px 12px #00000012;
+  font-size: 13px;
+}
+
+[hidden] {
+  display: none !important;
+}
+
+@media (max-width: 400px) {
+  .bottom-nav {
+    font-size: 11px;
+  }
+
+  main {
+    padding: 12px;
+  }
+}
